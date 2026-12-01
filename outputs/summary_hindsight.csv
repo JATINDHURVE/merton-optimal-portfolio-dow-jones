@@ -1,0 +1,6 @@
+strategy,median_final_value,median_cagr_pct,median_sharpe,median_max_drawdown_pct,stocks_beating_buy_and_hold,stocks_wiped_out
+buy_and_hold,3.7058,9.1405,0.4861,46.2790,,0.0000
+merton,5.8678,12.5417,0.4835,79.2366,29.0000,0.0000
+merton_hedge,5.7922,12.4443,0.4861,80.8994,29.0000,0.0000
+markowitz,4.2679,10.1745,0.4861,51.2479,29.0000,0.0000
+bayes_merton,4.1492,9.9672,0.4393,76.8025,18.0000,0.0000

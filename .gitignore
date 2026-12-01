@@ -1,0 +1,7 @@
+# Price downloads are rebuilt by scripts/download_data.py and never committed.
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
